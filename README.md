@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Excel Afonime 👋
+**Backend Developer · Node.js · TypeScript · MongoDB**
 
-<!--
-**itsxcell/itsxcell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build scalable backend systems and REST APIs for startups and businesses.
+Currently finishing my degree at Landmark University, Nigeria — open to freelance contracts, remote gigs, and internships.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Stack
+`Node.js` `TypeScript` `Express.js` `MongoDB` `REST APIs` `JWT Auth`
+
+---
+
+### 🔨 What I've built
+- **Telehealth platform backend** — therapist/patient booking, Agora video calls, JWT auth, background jobs
+- **Job scraper API** — automated data collection and REST endpoints
+- **More coming** — actively building in public
+
+---
+
+### 👀 Looking for
+Freelance contracts · Remote backend roles · Short-term gigs · Internships
+
+---
+
+📧 excelafonime@gmail.com
