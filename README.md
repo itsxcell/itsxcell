@@ -7,7 +7,7 @@ Currently finishing my degree at Landmark University, Nigeria — open to freela
 ---
 
 ### 🛠 Stack
-`Node.js` `TypeScript` `Express.js` `MongoDB` `REST APIs` `JWT Auth`
+`Node.js` `TypeScript` `Express.js` `MongoDB` `PostgreSQL` `REST APIs` `JWT Auth`
 
 ---
 
